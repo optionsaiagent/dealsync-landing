@@ -1,0 +1,69 @@
+---
+import Page from "../layouts/Page.astro";
+
+// Terms are defined once here and rendered as a visible <dl> AND as
+// DefinedTermSet JSON-LD, so the schema always matches the page.
+const terms = [
+  { id: "pre-qualification", term: "Pre-qualification", def: "An early estimate of what a buyer may be able to borrow, usually based on information the buyer reports that has not yet been verified." },
+  { id: "pre-approval", term: "Pre-approval", def: "A lender's review of a buyer's credit, income, and assets that results in a stated maximum purchase price and loan amount, subject to conditions such as an acceptable property and appraisal. It carries more weight than a pre-qualification because the information has been checked." },
+  { id: "pre-approval-letter", term: "Pre-approval letter (PAL)", def: "The letter a loan officer issues to document a pre-approval. A buyer's agent submits it with an offer to show the seller the buyer can obtain financing." },
+  { id: "verification-of-funds", term: "Verification of funds (VOF)", def: "A letter or statement showing that the buyer has the cash needed for the down payment and closing costs. Listing agents often ask for it alongside the pre-approval letter." },
+  { id: "processing", term: "Processing", def: "The stage after application when the lender's team collects and checks the documents needed to send the loan file to underwriting." },
+  { id: "underwriting", term: "Underwriting", def: "The lender's review of the complete loan file against the loan program's guidelines. It covers both the borrower and the property." },
+  { id: "conditional-loan-approval", term: "Conditional loan approval (CLA)", def: "An underwriter's approval of the loan subject to a list of remaining conditions, such as updated documents or a completed appraisal." },
+  { id: "final-loan-approval", term: "Final loan approval", def: "The underwriter's sign-off once every condition on the conditional approval has been satisfied." },
+  { id: "clear-to-close", term: "Clear to close (CTC)", def: "The lender's confirmation that the loan is fully approved and closing documents can be prepared and scheduled. It usually arrives together with final loan approval." },
+  { id: "loan-contingency", term: "Loan contingency", def: "A provision in the purchase contract that lets the buyer cancel, typically with the earnest money returned, if financing cannot be obtained by a set deadline. The terms and deadlines vary by contract and by state." },
+  { id: "appraisal", term: "Appraisal", def: "An independent opinion of the property's value, ordered by the lender. The loan is generally based on the lower of the appraised value and the purchase price." },
+  { id: "rate-lock", term: "Rate lock", def: "A lender's commitment to hold an interest rate for a set period. If the lock expires before closing, it may need to be extended or re-priced." },
+  { id: "earnest-money", term: "Earnest money deposit", def: "The deposit a buyer makes after an offer is accepted. It is held in escrow and applied toward the purchase at closing." },
+  { id: "debt-to-income", term: "Debt-to-income ratio (DTI)", def: "A borrower's monthly debt payments divided by gross monthly income. Lenders use it to judge whether the payment is affordable, and the limits vary by loan program." },
+  { id: "signing", term: "Signing", def: "The appointment where the buyer signs the closing and loan documents." },
+  { id: "funding", term: "Funding", def: "The point at which the lender sends the loan money to the escrow or closing agent." },
+  { id: "recording", term: "Recording", def: "The filing of the deed and the mortgage or deed of trust in the public record. In many markets the sale is officially complete at recording." },
+  { id: "lead-nurture", term: "Lead nurture", def: "Staying in useful, regular contact with a buyer who is not ready to move forward yet, so that the relationship is still there when they are." },
+];
+
+const meta = {
+  title: "Mortgage and Home-Buying Glossary for Agents and Loan Officers",
+  description: "Plain-English definitions of the loan milestones agents and loan officers track together: pre-approval, conditional approval, clear to close, and more.",
+  path: "/glossary",
+  eyebrow: "Glossary",
+  crumb: "Glossary",
+  updated: "December 10, 2026",
+  updatedISO: "2026-12-10",
+  keyTakeaway: "A purchase loan moves through a predictable set of milestones: pre-qualification, pre-approval, processing, underwriting, conditional loan approval, final loan approval and clear to close, then signing, funding, and recording. This glossary defines each one in plain English, along with the contract terms that depend on them.",
+  extraGraph: [
+    {
+      "@type": "DefinedTermSet",
+      "@id": "https://www.dealsync.me/glossary#terms",
+      "name": "Mortgage and home-buying glossary",
+      "hasDefinedTerm": terms.map((t) => ({
+        "@type": "DefinedTerm",
+        "@id": `https://www.dealsync.me/glossary#${t.id}`,
+        "name": t.term,
+        "description": t.def,
+        "inDefinedTermSet": "https://www.dealsync.me/glossary#terms",
+      })),
+    },
+  ],
+};
+---
+
+<Page {...meta}>
+  <p>These are the terms a loan officer and a real estate agent use with each other between the first conversation and closing day. They are listed in roughly the order a purchase loan moves through them.</p>
+
+  <dl>
+    {terms.map((t) => (
+      <>
+        <dt id={t.id}>{t.term}</dt>
+        <dd>{t.def}</dd>
+      </>
+    ))}
+  </dl>
+
+  <p class="note">These definitions are general education, not legal or lending advice. Exact meanings, requirements, and timelines vary by lender, loan program, purchase contract, and state. For the difference between the approval letters in more depth, see <a href="/blog/pre-approval-vs-prequalification">Pre-Approval vs. Pre-Qualification vs. Conditional Approval</a>.</p>
+
+  <h2>How DealSync uses these milestones</h2>
+  <p>In DealSync each of these stages is a status on a shared deal card, so the loan officer and the agent are always looking at the same milestone. See how it works for <a href="/for-loan-officers">loan officers</a> and for <a href="/for-realtors">Realtors</a>.</p>
+</Page>

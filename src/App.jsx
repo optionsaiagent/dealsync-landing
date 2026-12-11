@@ -1,4 +1,5 @@
 import { useState, useEffect, useLayoutEffect, useRef } from "react";
+import { PRICING, fmtPrice, ANNUAL_SAVINGS } from "./pricing.js";
 // Vercel Analytics is injected page-level via @vercel/analytics/astro in
 // index.astro / the blog layout — not here, to avoid double-counting.
 
@@ -882,8 +883,8 @@ function Pricing() {
   const soloFeatures = ["Everything in Free", "Unlimited partner invites", "Unlimited active deals", "Partner scorecard and analytics", "Lead nurture tracking", "Priority support", "30-day free trial"];
   const tiers = [
     { name: "Realtor Partner", price: "Free", period: "forever", color: T.amber, highlight: false, desc: "For Real Estate Agents invited by their LO partners.", features: ["Unlimited shared deals", "Real-time loan status updates", "Activity feed and notifications", "Conversation notes and history", "Mobile app access"] },
-    { name: "Solo LO", price: "$49", period: "/month", color: T.teal, highlight: false, desc: "For independent originators who want to convert more referrals into closings.", features: soloFeatures },
-    { name: "Solo LO Annual", price: "$499", period: "/year", color: T.teal, highlight: true, badge: "Save $89", desc: "Same Solo LO plan, billed yearly. Save $89 vs paying monthly.", features: soloFeatures },
+    { name: "Solo LO", price: fmtPrice(PRICING.soloMonthly), period: "/month", color: T.teal, highlight: false, desc: "For independent originators who want to convert more referrals into closings.", features: soloFeatures },
+    { name: "Solo LO Annual", price: fmtPrice(PRICING.soloAnnual), period: "/year", color: T.teal, highlight: true, badge: `Save ${fmtPrice(ANNUAL_SAVINGS)}`, desc: `Same Solo LO plan, billed yearly. Save ${fmtPrice(ANNUAL_SAVINGS)} vs paying monthly.`, features: soloFeatures },
   ];
 
   return (
@@ -1025,35 +1026,39 @@ function FounderSection() {
   );
 }
 
+// Homepage FAQ — exported so src/pages/index.astro can emit FAQPage JSON-LD
+// from the exact text rendered below. Edit here and both stay in sync.
+export const HOME_FAQS = [
+  {
+    q: "Will this replace my CRM?",
+    a: "No. DealSync is the layer between your CRM and your Realtor partner's CRM — the place where the LO–Realtor collaboration actually happens. Keep your existing tools. DealSync makes them work together.",
+  },
+  {
+    q: "What if my Realtor partner doesn't sign up?",
+    a: "Realtors are completely free, forever, and the invite is one click. Most LOs onboard their top 3–5 partners within the first week. If a partner won't sign up, you can still use DealSync solo — but you lose the shared-visibility benefit, which is the point.",
+  },
+  {
+    q: "How long does setup take?",
+    a: "Five minutes. Sign up, paste your existing lead list (DealSync's AI parses any spreadsheet format), copy your partner-invite link to your top Realtors. Done. No CRM migration, no configuration, no training.",
+  },
+  {
+    q: "What about my borrower's privacy?",
+    a: "Borrower data is stored in encrypted Supabase Postgres with role-based visibility — Realtors see only what's marked visible to them, private notes stay private, the borrower portal only shows borrower-friendly information (no LO-internal pricing). Standard SOC-equivalent practices.",
+  },
+  {
+    q: "Does the AI cost extra?",
+    a: "No — every AI feature (Coach me, conversation import, bulk lead import, weekly briefing) is included in your subscription. Cached results mean repeat clicks on the same deal don't cost anything extra.",
+  },
+  {
+    q: "Can I cancel anytime?",
+    a: "Yes. Cancel from inside the app, no questions, no forms, no \"win-back\" emails. Annual subscriptions can be canceled too — you keep access until the end of the period.",
+  },
+];
+
 function FAQ() {
   const m = useIsMobile();
   const [open, setOpen] = useState(0);
-  const items = [
-    {
-      q: "Will this replace my CRM?",
-      a: "No. DealSync is the layer between your CRM and your Realtor partner's CRM — the place where the LO–Realtor collaboration actually happens. Keep your existing tools. DealSync makes them work together.",
-    },
-    {
-      q: "What if my Realtor partner doesn't sign up?",
-      a: "Realtors are completely free, forever, and the invite is one click. Most LOs onboard their top 3–5 partners within the first week. If a partner won't sign up, you can still use DealSync solo — but you lose the shared-visibility benefit, which is the point.",
-    },
-    {
-      q: "How long does setup take?",
-      a: "Five minutes. Sign up, paste your existing lead list (DealSync's AI parses any spreadsheet format), copy your partner-invite link to your top Realtors. Done. No CRM migration, no configuration, no training.",
-    },
-    {
-      q: "What about my borrower's privacy?",
-      a: "Borrower data is stored in encrypted Supabase Postgres with role-based visibility — Realtors see only what's marked visible to them, private notes stay private, the borrower portal only shows borrower-friendly information (no LO-internal pricing). Standard SOC-equivalent practices.",
-    },
-    {
-      q: "Does the AI cost extra?",
-      a: "No — every AI feature (Coach me, conversation import, bulk lead import, weekly briefing) is included in your subscription. Cached results mean repeat clicks on the same deal don't cost anything extra.",
-    },
-    {
-      q: "Can I cancel anytime?",
-      a: "Yes. Cancel from inside the app, no questions, no forms, no \"win-back\" emails. Annual subscriptions can be canceled too — you keep access until the end of the period.",
-    },
-  ];
+  const items = HOME_FAQS;
 
   return (
     <section style={{ padding: m ? "60px 20px" : "100px 32px", position: "relative" }}>
@@ -1128,7 +1133,7 @@ function Footer() {
           {!m && <span style={{ fontSize: 12, color: T.ghostDim, marginLeft: 16 }}>The collaborative deal room for LOs and Realtors</span>}
         </div>
         <div style={{ fontSize: 12, color: T.ghostDim }}>
-         © 2026 DealSync.me · Built in Honolulu, HI · <a href="/blog" style={{ color: T.ghostDim, textDecoration: "none" }}>Blog</a> · <a href="/privacy.html" style={{ color: T.ghostDim, textDecoration: "none" }}>Privacy</a> · <a href="/terms.html" style={{ color: T.ghostDim, textDecoration: "none" }}>Terms</a> · <a href="/disclaimer.html" style={{ color: T.ghostDim, textDecoration: "none" }}>Legal Disclaimer</a> · <a href="mailto:support@dealsync.me" style={{ color: T.teal, textDecoration: "none" }}>support@dealsync.me</a>
+         © 2026 DealSync.me · Built in Honolulu, HI · <a href="/for-loan-officers" style={{ color: T.ghostDim, textDecoration: "none" }}>For LOs</a> · <a href="/for-realtors" style={{ color: T.ghostDim, textDecoration: "none" }}>For Realtors</a> · <a href="/pricing" style={{ color: T.ghostDim, textDecoration: "none" }}>Pricing</a> · <a href="/glossary" style={{ color: T.ghostDim, textDecoration: "none" }}>Glossary</a> · <a href="/blog" style={{ color: T.ghostDim, textDecoration: "none" }}>Blog</a> · <a href="/privacy.html" style={{ color: T.ghostDim, textDecoration: "none" }}>Privacy</a> · <a href="/terms.html" style={{ color: T.ghostDim, textDecoration: "none" }}>Terms</a> · <a href="/disclaimer.html" style={{ color: T.ghostDim, textDecoration: "none" }}>Legal Disclaimer</a> · <a href="mailto:support@dealsync.me" style={{ color: T.teal, textDecoration: "none" }}>support@dealsync.me</a>
         </div>
       </div>
     </footer>

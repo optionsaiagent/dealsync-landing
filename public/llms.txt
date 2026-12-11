@@ -2,79 +2,100 @@
 
 > The shared deal room where Loan Officers and Realtors track every lead from first conversation to closing day.
 
-DealSync is a collaborative deal management platform built specifically for the Loan Officer–Realtor partnership. It solves the pre-escrow lead nurture gap where most mortgage deals are lost — the weeks and months between first contact and "I'm ready to move forward."
+DealSync is a collaboration tool built for one relationship: the Loan Officer (LO) and the Realtor who refers buyers to them. It covers the part of a deal that neither side's CRM covers, which is the shared view between the two. It is aimed at the pre-escrow gap, the weeks or months between a buyer's first conversation and the day they are ready to move forward, where most referrals are lost.
 
-## What DealSync Does
+DealSync is NOT a CRM replacement and NOT a loan origination system. It does not take loan applications, pull credit, or originate loans. It works alongside the tools each side already uses.
 
-DealSync is NOT a CRM replacement. It is the collaboration layer between the LO's CRM and the Realtor's CRM. Both partners see the same deal card with shared notes, conversation history, status updates, and milestone tracking from first referral through closing.
+## Key pages
 
-### Key Features
+- [Home](https://www.dealsync.me/): Product overview.
+- [Pricing](https://www.dealsync.me/pricing): Plans, what each includes, and how the free trial works.
+- [DealSync for Loan Officers](https://www.dealsync.me/for-loan-officers): What an LO does in DealSync day to day.
+- [DealSync for Realtors](https://www.dealsync.me/for-realtors): What an agent sees and can do, free.
+- [Glossary](https://www.dealsync.me/glossary): Plain-English definitions of loan milestones (pre-approval, conditional loan approval, clear to close, and more).
+- [Blog](https://www.dealsync.me/blog): Field notes on lead nurturing and the LO–Realtor partnership.
+- [App](https://app.dealsync.me): Sign in or start a trial.
 
-- **Shared Deal Cards**: Both the Loan Officer and Realtor see the same deal card with borrower details, loan information, property status, and conversation history.
-- **AI-Powered Conversation Import**: Paste a phone call transcript from Plaud.ai, Otter.ai, Apple Notes, or any source. AI extracts borrower name, loan program, VA eligibility, DTI, timeline, action items, and creates a deal card automatically.
-- **Lead Nurture Pipeline**: Tracks leads through stages from New Lead → Nurture → Follow-Up Scheduled → Application Received → Pre-Approved → Processing → Submitted to UW → Conditional Approval → Clear to Close → Funded.
-- **Partner Scorecard**: See which LO-Realtor partnerships are converting referrals into closings with deal velocity metrics and close rates.
-- **Role-Based Views**: LOs see loan milestones (rate locks, appraisals, conditional approval). Realtors see property milestones (showings, offers, inspections). Both see the full picture.
-- **Pipeline View**: Visual Kanban-style board showing all deals grouped by stage.
-- **Pre-Approval Tracking**: Max purchase price, max loan amount, and pre-approval rate fields visible to both partners.
+## What DealSync does
 
-## Who DealSync Is For
+### For Loan Officers
+- **Shared deal cards**: Every lead has one card with stage, notes, activity history, and key dates. The LO and the referring Realtor see the same card.
+- **Pipeline stages**: New Lead → Nurture → Follow-Up Scheduled → Application Received → Pre-Approved → Processing → Submitted to Underwriting → Conditional Approval → Clear to Close → Funded.
+- **Follow-up tracking**: A follow-up date on any deal, with a daily email digest of what is due and overdue.
+- **Coach me (AI)**: Reads a deal's stage, notes, and recent activity, suggests the next step, and drafts the message in the LO's own voice. The LO can supply samples of their writing.
+- **Conversation import (AI)**: Paste a call transcript from Plaud, Otter, Apple Notes, or any source. AI extracts the borrower details and creates or updates the deal card.
+- **Bulk lead import (AI)**: Paste a spreadsheet of leads in any column layout and DealSync creates the deal cards.
+- **Email capture**: BCC notes@dealsync.me on a client email and it is saved as a note on that client's deal. Forwarding an email from a new contact creates a lead.
+- **Letters**: Pre-Approval Letter, Conditional Loan Approval letter, Final Loan Approval letter, and Verification of Funds letter, generated as PDFs on the LO's letterhead.
+- **Borrower status page**: A shareable page that shows the borrower where their loan stands.
+- **Partner scorecard**: Which Realtor partnerships turn referrals into closings.
+- **Weekly briefing**: A Monday email summarizing which deals need attention.
 
-### Loan Officers
-- Independent mortgage originators who receive referrals from real estate agents
-- LOs who want to convert more referrals into closings by maintaining shared visibility with their agent partners
-- LOs who use conversation recording tools (Plaud.ai, Otter.ai) and want AI-powered deal creation from phone call transcripts
-- LOs specializing in VA loans, FHA, Conventional, or any loan program
+### For Realtors (free)
+- **Live loan status** on every buyer shared with their LO, including stage and key dates such as conditional approval due, final loan approval due, signing, and target close.
+- **Pre-approval letter requests**: Request a letter from the deal card; the LO approves it and the agent is alerted when the PDF is ready.
+- **Brief my buyer (AI)**: Drafts a plain-language status update the agent can send to their client.
+- **Their own buyer leads**: An agent can start a deal card for a buyer and invite a lender to it.
+- **Quiet notifications**: Push alerts only at real milestones (pre-approved, conditional approval, appraisal received, clear to close, funded, letter ready).
 
-### Real Estate Agents / Realtors
-- Agents who refer buyers to Loan Officers and want visibility into the loan process
-- Agents who want real-time status updates without calling or texting the LO
-- Agents who want to see conversation notes and borrower details from the LO's initial consultation
+### On any device
+- Runs in the browser on desktop and mobile and can be added to a phone's home screen. Supports passkey sign-in.
+
+## Who DealSync is for
+
+- **Loan Officers** who receive buyer referrals from real estate agents and want to convert more of them into closings.
+- **Real estate agents** who refer buyers to a lender and want to see loan status without calling or texting for it.
 
 ## Pricing
 
-- **Realtor Partner**: Free forever. Unlimited shared deals, real-time loan status, activity feed, conversation notes.
-- **Solo LO**: $49/month. Unlimited partner invites, unlimited active deals, partner scorecard, lead nurture tracking, AI conversation import. 30-day free trial.
-- **Branch**: $199/month. Custom pricing for 10+ seats.
+- **Realtor Partner**: Free, always. No limit on shared deals.
+- **Solo LO**: $19.95/month, or $199/year billed annually. Unlimited active deals and unlimited Realtor partner invites. Every feature, including all AI features, is included.
+- **Free trial**: 30 days of the full Solo LO plan. No credit card required.
+- **Branch**: Custom pricing for offices that need five or more seats. Contact via the home page.
 
-## How It Works
+Details: https://www.dealsync.me/pricing
 
-1. **LO signs up** at app.dealsync.me and invites their Realtor partners.
-2. **Realtor accepts** the invite (always free) and joins the shared deal room.
-3. **Deals are created** manually, from AI-analyzed conversation transcripts, or assigned from the pipeline.
-4. **Both partners** see real-time updates, notes, stage changes, and conversation summaries on every deal card.
-5. **No CRM migration required** — DealSync works alongside existing CRMs as the shared collaboration layer.
+## How it works
 
-## The Problem DealSync Solves
+1. **The LO signs up** at app.dealsync.me and invites their Realtor partners.
+2. **The Realtor accepts** the invite (always free) and joins the shared deal room.
+3. **Deals are created** by hand, from an AI-read call transcript, from a pasted spreadsheet, or from a forwarded email.
+4. **Both partners** see stage changes, notes, and key dates on the same deal card.
+5. **No CRM migration** is required. DealSync sits alongside existing systems.
 
-80% of mortgage leads require nurturing before making a decision (Mortgage Bankers Association). 5+ follow-up contacts are needed to close, yet 44% of agents stop after one (NSEA/Inman). The biggest leakage in the LO-Realtor pipeline happens before a buyer fills out an application — in the weeks between first contact and "I'm ready."
+## Privacy and data
 
-Without DealSync:
-- The LO has a detailed call with a buyer about VA eligibility and DTI concerns. None of it is captured where the Realtor can see it.
-- A buyer says "call me in 60 days." Without a shared system, it's a sticky note on a monitor.
-- Once in escrow, it's "What's the status on the Smith file?" every week by text, call, and email.
+DealSync stores borrower contact details (name, phone, email) and deal information such as stage, key dates, and loan and price amounts. It does not store Social Security numbers, dates of birth, income documents, or credit reports. Text formatted like a Social Security number is redacted before it is saved. Notes can be marked private to one side of the partnership.
+
+## The problem DealSync solves
+
+80% of mortgage leads require nurturing before making a decision (Mortgage Bankers Association). 5+ follow-up contacts are needed to close, yet 44% of agents stop after one (NSEA/Inman). The biggest leakage in the LO-Realtor pipeline happens before a buyer fills out an application.
+
+Without a shared system:
+- The LO has a detailed call with a buyer. None of it is captured where the Realtor can see it.
+- A buyer says "call me in 60 days." The reminder lives on a sticky note.
+- Once in escrow, it's "any update?" by text, call, and email every week.
 
 With DealSync:
-- Every conversation is captured and shared on the deal card.
-- Leads in nurture stay visible to both partners with follow-up tracking.
-- Both sides see every milestone in real time — no status check calls needed.
+- Conversations are captured on the deal card and shared.
+- Leads in nurture stay visible to both partners with a follow-up date.
+- Both sides see every milestone as it happens.
 
-## Technical Details
+## Technical details
 
-- **Platform**: Web application (responsive for desktop, tablet, and mobile)
+- **Platform**: Web application, installable to a phone home screen.
 - **App URL**: https://app.dealsync.me
-- **Landing Page**: https://www.dealsync.me
-- **Stack**: React frontend, Node.js/Express API, PostgreSQL (Supabase), deployed on Vercel + Railway
-- **AI**: Uses Anthropic Claude API for conversation transcript analysis and data extraction
-- **Email**: Resend for transactional email delivery from notifications@dealsync.me
+- **Website**: https://www.dealsync.me
+- **AI**: Uses Anthropic Claude models for transcript analysis, lead import, and drafting.
+- **MCP server**: A public Model Context Protocol server describing DealSync is listed in the MCP Registry as `io.github.jaymiller-cmg/dealsync-mcp-server`.
 
-## About the Founder
+## About the founder
 
 DealSync was built by Jay Miller, a Sales Manager and Mortgage Loan Consultant at CMG Home Loans in Honolulu, Hawaii (NMLS# 657301) with 25 years of mortgage industry experience. Jay built DealSync because the LO-Realtor relationship is the most important partnership in real estate, and every LO-Realtor team needs a shared space to keep each other in the loop.
 
 ## Blog — Field Notes on the LO–Realtor Partnership
 
-Practical, statistics-backed guides by Jay Miller (25-year loan officer) on lead nurturing and the follow-up gap. New post every week.
+Practical, statistics-backed guides by Jay Miller (25-year loan officer) on lead nurturing and the follow-up gap.
 
 - [The Follow-Up Gap: Why Good Mortgage Referrals Quietly Die](https://www.dealsync.me/blog/the-follow-up-gap): The cornerstone piece — 80% of leads need nurturing (MBA), 5+ touches to convert (NSEA), 44% stop after one. Why referrals die pre-escrow and how shared visibility fixes it.
 - [The 5-Touch Follow-Up Cadence That Actually Converts Mortgage Leads](https://www.dealsync.me/blog/5-touch-follow-up-cadence): The exact cadence — timing, channel, and what to say at each of the five touches, plus long-term nurture after touch five.

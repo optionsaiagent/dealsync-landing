@@ -1,0 +1,76 @@
+---
+import Page from "../layouts/Page.astro";
+import { PRICING, fmtPrice } from "../pricing.js";
+
+const monthly = fmtPrice(PRICING.soloMonthly);
+const annual = fmtPrice(PRICING.soloAnnual);
+const trial = PRICING.trialDays;
+
+const meta = {
+  title: "DealSync for Loan Officers: Convert More Realtor Referrals",
+  description: "How loan officers use DealSync: a shared deal room with each Realtor partner, follow-up tracking, AI-drafted next steps, and approval letters in a few clicks.",
+  path: "/for-loan-officers",
+  eyebrow: "For loan officers",
+  crumb: "For loan officers",
+  updated: "December 10, 2026",
+  updatedISO: "2026-12-10",
+  keyTakeaway: "DealSync gives a loan officer one shared deal room with each Realtor partner. Every referral gets a deal card both sides can see, a follow-up date that does not get lost, and a status the agent can check without texting you. It works alongside your CRM and loan origination system and does not replace either one.",
+  faqs: [
+    {
+      q: "Does DealSync replace my CRM or loan origination system?",
+      a: "No. DealSync is the collaboration layer between your systems and your Realtor partner's. It does not take loan applications, pull credit, or originate loans. You keep your CRM and LOS and use DealSync for the part they do not cover, which is the shared view with the agent.",
+    },
+    {
+      q: "What borrower information does DealSync store?",
+      a: "Contact details, meaning name, phone, and email, plus deal information such as stage, key dates, and loan and price amounts. It does not store Social Security numbers, dates of birth, income documents, or credit reports, and text that looks like a Social Security number is redacted before it is saved.",
+    },
+    {
+      q: "How do my Realtor partners join?",
+      a: "You send each partner an invite from inside DealSync. Their account is free, and once they accept they see the deals you share with them.",
+    },
+    {
+      q: "Can I log emails and calls without retyping them?",
+      a: "Yes. BCC notes@dealsync.me on an email to a client and it is saved as a note on that client's deal. For calls, paste a transcript from a recorder such as Plaud or Otter and the AI creates or updates the deal card.",
+    },
+    {
+      q: "What does Coach me do?",
+      a: "Coach me reads a deal's stage, notes, and recent activity, suggests the next step, and drafts the message for you. You can paste samples of your own emails so the drafts sound like you.",
+    },
+    {
+      q: "How much does it cost?",
+      a: `The Solo LO plan is ${monthly} per month or ${annual} per year, after a ${trial}-day free trial with no credit card required. Your Realtor partners are free.`,
+    },
+  ],
+};
+---
+
+<Page {...meta}>
+  <h2>The problem it solves</h2>
+  <p>Most referrals are not lost at the closing table. They are lost in the weeks between the first conversation and the day the buyer is ready, when the notes live in one person's head and the follow-up lives on a sticky note. We wrote about that gap in <a href="/blog/the-follow-up-gap">The Follow-Up Gap</a>.</p>
+  <p>DealSync closes it by giving you and the agent the same view of every buyer, from first call to funded.</p>
+
+  <h2>What you do in DealSync day to day</h2>
+  <ul>
+    <li><strong>Track every lead on a shared deal card.</strong> Stage, notes, key dates, and the next follow-up are visible to you and to the agent who referred the buyer.</li>
+    <li><strong>Never lose a follow-up.</strong> Set a follow-up date on any deal. A daily digest tells you what is due and what is overdue.</li>
+    <li><strong>Capture conversations without typing.</strong> Paste a call transcript and the AI builds the deal card. BCC notes@dealsync.me on a client email and it lands on the right deal as a note.</li>
+    <li><strong>Get a suggested next step.</strong> Coach me reviews the deal and drafts the next message in your voice.</li>
+    <li><strong>Issue letters in a few clicks.</strong> Pre-approval, conditional approval, final approval, and verification of funds letters are generated as PDFs on your letterhead. Agents can request a pre-approval letter from their side and you approve it.</li>
+    <li><strong>Share status with the borrower.</strong> A borrower status page shows your client where the loan stands, so they do not have to ask.</li>
+    <li><strong>See which partnerships produce.</strong> The partner scorecard shows which Realtor relationships turn referrals into closings.</li>
+  </ul>
+
+  <h2>What your Realtor partners see</h2>
+  <p>Agents get live loan status on every shared buyer, the notes you choose to share, and alerts at real milestones: pre-approved, conditional approval, appraisal received, clear to close, funded, and letter ready. It is free for them. The details are on the <a href="/for-realtors">DealSync for Realtors</a> page.</p>
+
+  <h2>What DealSync is not</h2>
+  <p>It is not a CRM and it is not a loan origination system. It does not take applications, pull credit, or store income documents. It is built to sit next to the tools you already have.</p>
+
+  <h2>Getting started</h2>
+  <ol>
+    <li>Sign up at <a href="https://app.dealsync.me">app.dealsync.me</a>. The trial is {trial} days and needs no credit card.</li>
+    <li>Add your leads one at a time, or paste a spreadsheet and let the bulk import create the deal cards.</li>
+    <li>Invite the Realtor partners you work with most.</li>
+  </ol>
+  <p>Plans and what they include are on the <a href="/pricing">pricing page</a>.</p>
+</Page>

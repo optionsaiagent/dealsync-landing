@@ -63,7 +63,7 @@ no hype, no exclamation points, real stats with sources. End each post with
 - **DealSync tie-in:** stalled-deal detection surfaces them; Coach's cold-lead pivot.
 - **Links:** ← the-follow-up-gap, ← 5-touch-follow-up-cadence.
 
-### 7 — The "Any Update?" Problem: Ending the Status-Check Text Loop ✅ drafted Dec 1 2026 (PR awaiting review)
+### 7 — The "Any Update?" Problem: Ending the Status-Check Text Loop ✅ published Dec 10 2026
 - **Keyword/intent:** "real estate transaction communication" · awareness
 - **Angle:** the constant status-chasing between agent/LO/borrower, and how shared visibility ends it.
 - **DealSync tie-in:** borrower portal + shared status.
