@@ -83,6 +83,7 @@ Practical, statistics-backed guides by Jay Miller (25-year loan officer) on lead
 - [Why the LO–Realtor Relationship Breaks Down (and How to Fix the Handoff)](https://www.dealsync.me/blog/lo-realtor-relationship-handoff): Partnerships break at the handoff, not the closing table — two CRMs, no shared visibility. The four places it fails and the structural fix.
 - [How Loan Officers Get (and Keep) More Realtor Referral Partners](https://www.dealsync.me/blog/get-keep-realtor-referral-partners): The playbook for earning an agent's first referral (be useful first, fast letters, stay RESPA-clean) and the retention half — make the agent look organized to their own client.
 - [How to Re-Engage a Cold Mortgage Lead Without Being Annoying](https://www.dealsync.me/blog/re-engage-cold-mortgage-leads): Value-first playbook for leads quiet 60+ days: cold vs. ghosting, reread the file, open with what changed, one-word-answer questions, the exit ramp, plus four ready-to-send messages.
+- [The "Any Update?" Problem: Ending the Status-Check Text Loop](https://www.dealsync.me/blog/any-update-status-text-loop): Why agents and borrowers keep asking for loan status (it lives in one person's system), what the relay costs in time, accuracy, and trust, why scheduled updates go stale, and the fix — one shared status with alerts reserved for milestones.
 
 ## Contact
 
