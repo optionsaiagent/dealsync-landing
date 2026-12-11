@@ -2,7 +2,8 @@
 // Static landing page. Astro renders <LandingPage /> to HTML at build time
 // (great for SEO — crawlers get the real content), then client:load hydrates
 // it so all the interactivity (forms, Turnstile, animations) works.
-import LandingPage from "../App.jsx";
+import LandingPage, { HOME_FAQS } from "../App.jsx";
+import { PRICING } from "../pricing.js";
 import Analytics from "@vercel/analytics/astro";
 ---
 
@@ -46,19 +47,66 @@ import Analytics from "@vercel/analytics/astro";
     <!-- Structured Data -->
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "DealSync",
-      "url": "https://www.dealsync.me",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web",
-      "description": "The shared deal room where Loan Officers and Realtors track every lead from first conversation to closing day.",
-      "offers": { "@type": "Offer", "price": "49", "priceCurrency": "USD", "priceValidUntil": "2027-12-31" },
-      "author": {
-        "@type": "Person",
-        "name": "Jay Miller",
-        "jobTitle": "Sales Manager & Mortgage Loan Consultant",
-        "address": { "@type": "PostalAddress", "addressLocality": "Honolulu", "addressRegion": "HI" }
-      }
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.dealsync.me/#org",
+          "name": "DealSync",
+          "url": "https://www.dealsync.me/",
+          "logo": { "@type": "ImageObject", "url": "https://www.dealsync.me/og-image.png" },
+          "description": "DealSync makes the shared deal room where Loan Officers and Realtors track every lead from first conversation to closing day.",
+          "founder": { "@type": "Person", "name": "Jay Miller", "jobTitle": "Sales Manager & Mortgage Loan Consultant", "address": { "@type": "PostalAddress", "addressLocality": "Honolulu", "addressRegion": "HI" } }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.dealsync.me/#website",
+          "name": "DealSync",
+          "url": "https://www.dealsync.me/",
+          "publisher": { "@id": "https://www.dealsync.me/#org" }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://www.dealsync.me/#app",
+          "name": "DealSync",
+          "url": "https://www.dealsync.me",
+          "applicationCategory": "BusinessApplication",
+          "applicationSubCategory": "Mortgage and real estate collaboration software",
+          "operatingSystem": "Web",
+          "description": "The shared deal room where Loan Officers and Realtors track every lead from first conversation to closing day.",
+          "featureList": [
+            "Shared deal cards for a Loan Officer and Realtor",
+            "Follow-up tracking with a daily digest",
+            "AI-suggested next step and drafted message (Coach me)",
+            "AI import of call transcripts and lead spreadsheets",
+            "Pre-approval, conditional approval, final approval, and verification of funds letters",
+            "In-app pre-approval letter requests for Realtors",
+            "Borrower status page",
+            "Email-to-note capture by BCC",
+            "Partner scorecard"
+          ],
+          "offers": [
+            { "@type": "Offer", "name": "Solo LO (monthly)", "price": String(PRICING.soloMonthly), "priceCurrency": "USD", "priceValidUntil": PRICING.validUntil, "url": "https://www.dealsync.me/pricing" },
+            { "@type": "Offer", "name": "Solo LO (annual)", "price": String(PRICING.soloAnnual), "priceCurrency": "USD", "priceValidUntil": PRICING.validUntil, "url": "https://www.dealsync.me/pricing" },
+            { "@type": "Offer", "name": "Realtor Partner", "price": "0", "priceCurrency": "USD", "url": "https://www.dealsync.me/pricing" }
+          ],
+          "publisher": { "@id": "https://www.dealsync.me/#org" },
+          "author": {
+            "@type": "Person",
+            "name": "Jay Miller",
+            "jobTitle": "Sales Manager & Mortgage Loan Consultant",
+            "address": { "@type": "PostalAddress", "addressLocality": "Honolulu", "addressRegion": "HI" }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.dealsync.me/#faq",
+          "mainEntity": HOME_FAQS.map((f) => ({
+            "@type": "Question",
+            "name": f.q,
+            "acceptedAnswer": { "@type": "Answer", "text": f.a }
+          }))
+        }
+      ]
     })} />
   </head>
   <body>

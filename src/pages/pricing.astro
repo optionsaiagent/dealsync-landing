@@ -1,0 +1,103 @@
+---
+import Page from "../layouts/Page.astro";
+import { PRICING, fmtPrice, ANNUAL_SAVINGS } from "../pricing.js";
+
+const monthly = fmtPrice(PRICING.soloMonthly);
+const annual = fmtPrice(PRICING.soloAnnual);
+const savings = fmtPrice(ANNUAL_SAVINGS);
+const trial = PRICING.trialDays;
+
+const meta = {
+  title: "DealSync Pricing: Plans for Loan Officers, Free for Realtors",
+  description: `DealSync costs ${monthly} per month or ${annual} per year for loan officers, with a ${trial}-day free trial and no credit card. Realtor partners are always free.`,
+  path: "/pricing",
+  eyebrow: "Pricing",
+  crumb: "Pricing",
+  updated: "December 10, 2026",
+  updatedISO: "2026-12-10",
+  keyTakeaway: `DealSync is free for Realtors, always. Loan officers pay ${monthly} per month, or ${annual} per year on the annual plan, which saves about ${savings}. Every loan officer account starts with a ${trial}-day free trial with no credit card required, and every plan includes every feature, including the AI tools.`,
+  faqs: [
+    {
+      q: "How much does DealSync cost for a loan officer?",
+      a: `The Solo LO plan is ${monthly} per month. The annual plan is ${annual} per year, which saves about ${savings} compared with paying monthly. Both include unlimited active deals, unlimited Realtor partner invites, and every feature.`,
+    },
+    {
+      q: "Is DealSync really free for Realtors?",
+      a: "Yes. Realtor accounts are free with no limit on shared deals. The loan officer pays for the subscription and invites their agent partners at no cost to the agent.",
+    },
+    {
+      q: "Is there a free trial?",
+      a: `Yes. Loan officers get a ${trial}-day trial of the full Solo plan with no credit card required. Adding a card before the trial ends keeps new deal creation turned on. Your existing data is preserved either way.`,
+    },
+    {
+      q: "Do the AI features cost extra?",
+      a: "No. Coach me, conversation import, bulk lead import, and the weekly briefing are all included in the subscription.",
+    },
+    {
+      q: "Can I cancel anytime?",
+      a: "Yes. You can cancel from inside the app. Annual subscriptions can be canceled too, and you keep access until the end of the period you paid for.",
+    },
+    {
+      q: "Do you offer team or branch pricing?",
+      a: "Yes. Offices that need five or more loan officer seats can contact us for Branch pricing from the pricing section of the DealSync home page.",
+    },
+  ],
+  extraGraph: [
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.dealsync.me/pricing#plans",
+      "name": "DealSync plans",
+      "itemListElement": [
+        { "@type": "Offer", "name": "Realtor Partner", "price": "0", "priceCurrency": "USD", "description": "Free for real estate agents invited by their loan officer partner." },
+        { "@type": "Offer", "name": "Solo LO (monthly)", "price": String(PRICING.soloMonthly), "priceCurrency": "USD", "priceValidUntil": PRICING.validUntil, "description": "For independent loan officers, billed monthly." },
+        { "@type": "Offer", "name": "Solo LO (annual)", "price": String(PRICING.soloAnnual), "priceCurrency": "USD", "priceValidUntil": PRICING.validUntil, "description": "The same Solo LO plan, billed yearly." },
+      ],
+    },
+  ],
+};
+---
+
+<Page {...meta}>
+  <p>DealSync has one paid plan, for loan officers, and one free plan, for the Realtors they work with. There are no per-deal fees, no per-partner fees, and no paid add-ons.</p>
+
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Plan</th><th>Price</th><th>Who it is for</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Realtor Partner</td><td>Free, always</td><td>Real estate agents invited by their loan officer partner.</td></tr>
+        <tr><td>Solo LO</td><td>{monthly} per month</td><td>Independent loan officers who want to convert more referrals into closings.</td></tr>
+        <tr><td>Solo LO Annual</td><td>{annual} per year</td><td>The same Solo LO plan billed yearly, saving about {savings}.</td></tr>
+        <tr><td>Branch</td><td>Contact us</td><td>Offices that need five or more loan officer seats.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>What the Solo LO plan includes</h2>
+  <ul>
+    <li>Unlimited active deals and unlimited Realtor partner invites.</li>
+    <li>Shared deal cards with notes, activity history, and key dates that both partners can see.</li>
+    <li>Follow-up tracking with a daily digest of what is due.</li>
+    <li>Coach me, which suggests the next step on a deal and drafts the message in your voice.</li>
+    <li>Conversation import and bulk lead import, which turn a call transcript or a spreadsheet into deal cards.</li>
+    <li>Pre-approval, conditional approval, final approval, and verification of funds letters issued from your letterhead.</li>
+    <li>A borrower status page you can share with your client.</li>
+    <li>A partner scorecard showing which Realtor relationships turn referrals into closings.</li>
+  </ul>
+
+  <h2>What Realtors get for free</h2>
+  <ul>
+    <li>Live loan status on every buyer they share with their loan officer.</li>
+    <li>Shared notes and the dates that matter, such as conditional approval and closing.</li>
+    <li>In-app pre-approval letter requests, with an alert when the letter is ready.</li>
+    <li>An AI-drafted status update they can send to their buyer.</li>
+  </ul>
+  <p>See the full picture on the <a href="/for-realtors">DealSync for Realtors</a> page.</p>
+
+  <h2>How the free trial works</h2>
+  <p>A loan officer signs up at <a href="https://app.dealsync.me">app.dealsync.me</a> and gets {trial} days of the full Solo plan. No credit card is required to start. Add a card before the trial ends to keep creating new deals. If you do not, your existing deals and notes stay in your account.</p>
+
+  <h2>Teams and branches</h2>
+  <p>If your office needs five or more seats, use the Branch inquiry form in the <a href="/#pricing">pricing section of the home page</a> and we will follow up with a quote.</p>
+</Page>

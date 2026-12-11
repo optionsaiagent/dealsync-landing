@@ -1,0 +1,65 @@
+---
+import Page from "../layouts/Page.astro";
+
+const meta = {
+  title: "DealSync for Realtors: Free Loan Status on Every Buyer",
+  description: "Realtors use DealSync free to see live loan status on every buyer, request pre-approval letters, and send clients updates without chasing the lender.",
+  path: "/for-realtors",
+  eyebrow: "For Realtors",
+  crumb: "For Realtors",
+  updated: "December 10, 2026",
+  updatedISO: "2026-12-10",
+  keyTakeaway: "DealSync is free for real estate agents. Your loan officer partner invites you, and from then on you see live loan status on every buyer you share, the notes from their conversations, and the dates that matter. You can request a pre-approval letter from inside the app and get an alert when it is ready.",
+  faqs: [
+    {
+      q: "Is DealSync really free for Realtors?",
+      a: "Yes. Realtor accounts are free with no limit on shared deals and no trial period. The loan officer pays for the subscription.",
+    },
+    {
+      q: "How do I get a DealSync account as an agent?",
+      a: "Your loan officer partner sends you an invite from their DealSync account. If your lender does not use DealSync yet, send them to the DealSync for loan officers page and ask them to invite you once they sign up.",
+    },
+    {
+      q: "What can I see about my buyer's loan?",
+      a: "The current loan stage, the key dates such as conditional approval and closing, the pre-approval maximum purchase price and loan amount, and the notes your loan officer shares. Notes your loan officer marks private stay private.",
+    },
+    {
+      q: "Will I get flooded with notifications?",
+      a: "No. Push alerts are reserved for real milestones: pre-approved, conditional approval, appraisal received, clear to close, funded, and a letter being ready. Everything else waits in the app for when you check.",
+    },
+    {
+      q: "Can my loan officer see my commission?",
+      a: "No. Any commission rate you enter is private to you and is never shown to your loan officer partner.",
+    },
+  ],
+};
+---
+
+<Page {...meta}>
+  <h2>What you see</h2>
+  <p>Every buyer you share with your loan officer has one deal card. You and the loan officer are looking at the same card, so the status you see is the status they see.</p>
+  <ul>
+    <li><strong>Where the loan stands.</strong> The current stage, from pre-approved through conditional approval, clear to close, and funded.</li>
+    <li><strong>The dates that matter.</strong> Conditional approval due, final loan approval due, signing, and target close.</li>
+    <li><strong>What was discussed.</strong> The notes your loan officer shares from their conversations with the buyer.</li>
+    <li><strong>What the buyer is approved for.</strong> The pre-approval maximum purchase price and loan amount.</li>
+  </ul>
+
+  <h2>What you can do</h2>
+  <ul>
+    <li><strong>Request a pre-approval letter.</strong> Ask for one from the deal card with the price you need. Your loan officer approves it and you get an alert when the PDF is ready.</li>
+    <li><strong>Keep your letters in one place.</strong> Approved letters are stored with the deal so you can pull one up when you write an offer.</li>
+    <li><strong>Send your buyer an update.</strong> Brief my buyer drafts a plain-language status update from the deal's current state. You edit it and send it yourself.</li>
+    <li><strong>Add your own buyers.</strong> Start a deal card for a new buyer and invite a lender to it.</li>
+    <li><strong>Use it from your phone.</strong> DealSync runs in the browser and can be added to your home screen.</li>
+  </ul>
+
+  <h2>Why it ends the status-check loop</h2>
+  <p>The "any update?" text exists because the loan's status lives in the lender's system and nowhere else. When you can check it yourself, you stop needing to ask. We covered why that loop happens in <a href="/blog/any-update-status-text-loop">The "Any Update?" Problem</a>.</p>
+
+  <h2>What it costs</h2>
+  <p>Nothing. Realtor accounts are free, always. See the <a href="/pricing">pricing page</a> for what your loan officer pays.</p>
+
+  <h2>How to get access</h2>
+  <p>Ask your loan officer to invite you from their DealSync account. If they are not using it yet, point them to <a href="/for-loan-officers">DealSync for loan officers</a>.</p>
+</Page>
