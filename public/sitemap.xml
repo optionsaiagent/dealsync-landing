@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://www.dealsync.me/blog</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -99,6 +99,12 @@
   <url>
     <loc>https://www.dealsync.me/blog/any-update-status-text-loop</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.dealsync.me/blog/keep-borrowers-engaged</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

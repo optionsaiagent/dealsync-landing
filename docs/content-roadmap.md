@@ -32,8 +32,8 @@ on roughly one post in three is written TO the agent. Those are marked
 | 5 | ✅ | get-keep-realtor-referral-partners | How Loan Officers Get (and Keep) More Realtor Referral Partners | Partnership |
 | 6 | ✅ | re-engage-cold-mortgage-leads | How to Re-Engage a Cold Mortgage Lead Without Being Annoying | Nurture |
 | 7 | ✅ | any-update-status-text-loop | The "Any Update?" Problem: Ending the Status-Check Text Loop | Borrower |
-| 8 | ⏳ | keep-borrowers-engaged | How to Keep a Borrower Engaged from Pre-Approval to Closing | Borrower |
-| 9 | ⬜ | cost-of-a-forgotten-follow-up | The Real Cost of a Forgotten Follow-Up: A Loan Officer's Math | Nurture |
+| 8 | ✅ | keep-borrowers-engaged | How to Keep a Borrower Engaged from Pre-Approval to Closing | Borrower |
+| 9 | ⏳ | cost-of-a-forgotten-follow-up | The Real Cost of a Forgotten Follow-Up: A Loan Officer's Math | Nurture |
 | 10 | ⬜ | fast-pre-approval-letters-win-offers | How Fast Pre-Approval Letters Win Offers in a Hot Market | Borrower |
 | 11 | ⬜ | conditional-loan-approval-explained | What Is Conditional Loan Approval? What Happens Next and How Long It Takes | Borrower |
 | 12 | ⬜ | what-realtors-want-from-loan-officers | What Real Estate Agents Actually Want from a Loan Officer | Partnership |
@@ -87,13 +87,13 @@ on roughly one post in three is written TO the agent. Those are marked
 - **DealSync tie-in:** borrower portal + shared status.
 - **Links:** ← lo-realtor-relationship-handoff, ← get-keep-realtor-referral-partners, ← re-engage-cold-mortgage-leads; → pre-approval-vs-prequalification.
 
-### 8 — How to Keep a Borrower Engaged from Pre-Approval to Closing ⏳ NEXT
+### 8 — How to Keep a Borrower Engaged from Pre-Approval to Closing ✅ drafted Dec 14 2026 (PR awaiting review)
 - **Keyword/intent:** "keep borrowers engaged" / "borrower communication" · awareness
 - **Angle:** the comms cadence that stops borrowers drifting (or being poached) mid-process.
 - **DealSync tie-in:** live status link + milestone updates.
 - **Links:** ← pre-approval-vs-prequalification, ← any-update-status-text-loop.
 
-### 9 — The Real Cost of a Forgotten Follow-Up: A Loan Officer's Math
+### 9 — The Real Cost of a Forgotten Follow-Up: A Loan Officer's Math ⏳ NEXT
 - **Keyword/intent:** linkable thought/data piece · awareness · **shareable**
 - **Angle:** quantify what one forgotten lead costs over a year (commission + the referral stream + the agent relationship).
 - **DealSync tie-in:** the system that makes forgetting impossible.
