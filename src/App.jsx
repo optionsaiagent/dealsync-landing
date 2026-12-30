@@ -1015,7 +1015,7 @@ function FounderSection() {
               <div style={{ width: 48, height: 48, borderRadius: 10, background: `linear-gradient(135deg, ${T.navyMid}, ${T.slate})`, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 16, fontWeight: 600, color: T.teal, border: `1px solid ${T.border}` }}>JM</div>
               <div>
                 <div style={{ fontSize: 15, fontWeight: 600, color: T.white }}>Jay Miller</div>
-                <div style={{ fontSize: 12, color: T.ghostDim }}>Sales Manager & Mortgage Loan Consultant · NMLS# 657301</div>
+                <div style={{ fontSize: 12, color: T.ghostDim }}>Sales Manager and Certified Mortgage Advisor · NMLS# 657301</div>
                 <div style={{ fontSize: 12, color: T.ghostDim }}>25 years in the mortgage industry · Honolulu, HI</div>
               </div>
             </div>
